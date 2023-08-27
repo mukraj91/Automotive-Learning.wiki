@@ -8,6 +8,7 @@
 * Home Application
 
 
+![boot-se](https://github.com/mukraj91/Automotive-Learning/assets/39798684/fd1291fc-6d88-46d8-af30-04007e8d76ef)
 
 ![init](https://github.com/mukraj91/Automotive-Learning/assets/39798684/e38083bd-5f93-429b-9fc2-f38fc98b742f)
 
