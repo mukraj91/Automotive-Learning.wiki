@@ -38,10 +38,10 @@ Bootloader resides in different memory
 Note : 
 - In case of NOR memory no need to copy bootloader into SRAM(Static Read Access Memory)
 - In case of NAND, EMMC, UFS
-  - it has to copy bootloader into SRAM(Static RAM)
+  - It has to copy bootloader into SRAM(Static RAM)
   
 Boot can happen from different peripherals
-- like Network/USB/UART
+- Like Network/USB/UART
 
 Once the bootloader will get loaded PC will point to bootloader images and it will start executing
 
@@ -61,15 +61,18 @@ Note:
 
 
 Bootloader can get executed in two stages
-One Stage
+
+First Stage : 
+
 1. When bootloader image hosted in XIP(NOR memory)
 2. When bootloader can be accommodated in SRAM
-(after copying complete bootloader image from NAND, EMMC/UFS/etc memory if it get fitted within the size of SRAM)
---> Bootloader will execute in one stage.
+     (after copying complete bootloader image from NAND, EMMC/UFS/etc memory if it get fitted within the size of SRAM)
+  --> Bootloader will execute in first stage.
 
-Two Stage
---> if bootloader is bigger in size compare to SRAM size then bootloader has to split into 2 stages
-1. Minimal bootloader which will first get loaded into SRAM
+Two Stage : 
+
+--> If bootloader is bigger in size compare to SRAM size then bootloader has to split into 2 stages
+1.  Minimal bootloader which will first get loaded into SRAM
    --> minimal bootloader has to initialize DRAM 
    --> then the actual bootloader has to get loaded into DRAM 
    --> after that execution of bootloader will start from DRAM
