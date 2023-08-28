@@ -36,6 +36,67 @@ Bootloader resides in different memory
   Code Shadowing
    - NAND, EMMC, UFS etc
 
+Note : 
+- In case of NOR memory no need to copy bootloader into SRAM(Static Read Access Memory)
+- In case of NAND, EMMC, UFS
+  - it has to copy bootloader into SRAM(Static RAM)
+  
+Boot can happen from different peripherals
+- like Network/USB/UART
+
+Once the bootloader will get loaded PC will point to bootloader images and it will start executing
+
+Memory and there usages
+1.ROM -> Boot ROM code
+2.NOR(XIP) -> Boot loader execution
+3.SRAM -> Boot loader execution
+4.DRAM(Dynamic RAM) -> Kernel and other user process execution
+5.NAND/EMMC/UFS/etc. -> To host boot loader and other images
+
+Note: 
+-SRAM is very fast compare to DRAM 
+-DRAM is cheaper than SRAM
+-SRAM is part of Soc
+-NOR is a separate memory which is having XIP(Execute in place) capability, not all NOR memory have XIP capabilities.
+-ROM is also a part of Soc
+
+
+Bootloader can get executed in two stages
+One Stage
+1. when bootloader image hosted in XIP(NOR memory)
+2. when bootloader can be accommodated in SRAM
+(after copying complete bootloader image from NAND, EMMC/UFS/etc memory if it get fitted within the size of SRAM)
+--> Bootloader will execute in one stage.
+
+Two Stage
+--> if bootloader is bigger in size compare to SRAM size then bootloader has to split into 2 stages
+1. Minimal bootloader which will first get loaded into SRAM
+   --> minimal bootloader has to initialize DRAM 
+   --> then the actual bootloader has to get loaded into DRAM 
+   --> after that execution of bootloader will start from DRAM
+
+So in 1st stage minimal bootloader will initialize the DRAM and then the actual bootloader will get loaded into DRAM
+and in 2nd stage bootloader will start executing from DRAM.
+
+**actual code of the bootloader has to be copied into DRAM 
+
+Functions of Bootloader  
+1. Initialize clock and memory
+2. Locates and loads kernel images into DRAM (kernel image will get loaded into DRAM and will start executing)
+3. Sets the boot argument
+   e.g ACPI configuration, DTB configuration 
+4. passes control to kernel image
+
+Note ACPI configuration, DTB configuration, Device tree configuration will be sent to kernel 
+
+bootloader passes these information to the kernel.
+kernel will use that information to identify different peripherals present in the system 
+
+Kernel do's
+- initialize peripherals like LCD, HDMI, Display etc
+- mount root file system
+once the root file system mounted kernel will get access to init binary
+- Starts the first user space process init
 
 ***
 
