@@ -12,10 +12,9 @@
 
 ***
 
+### Bootloader 
 
-## Bootloader 
-
-BootUp Sequence :
+_BootUp Sequence :_
 
 Program Counter is pointed to Reset Vector(Address in the ROM memory) --> which is Pointing to the ROM code
 
@@ -27,8 +26,8 @@ Functionality of ROM code
 - configure CPU
 - detect and load valid bootloader image then it will get invoked
 
-bootstrap pin** --
-** we have to configure 0 or 1 for a specific flag(need to discover) which will tell ROM where the bootloader is 
+Bootstrap pin  -->
+we have to configure 0 or 1 for a specific flag(need to discover) which will tell ROM where the bootloader is 
 
 Bootloader resides in different memory
 - Boot from Memory
@@ -47,24 +46,24 @@ Boot can happen from different peripherals
 Once the bootloader will get loaded PC will point to bootloader images and it will start executing
 
 Memory and there usages
-1.ROM -> Boot ROM code
-2.NOR(XIP) -> Boot loader execution
-3.SRAM -> Boot loader execution
-4.DRAM(Dynamic RAM) -> Kernel and other user process execution
-5.NAND/EMMC/UFS/etc. -> To host boot loader and other images
+1. ROM -> Boot ROM code
+2. NOR(XIP) -> Boot loader execution
+3. SRAM -> Boot loader execution
+4. DRAM(Dynamic RAM) -> Kernel and other user process execution
+5. NAND/EMMC/UFS/etc. -> To host boot loader and other images
 
 Note: 
--SRAM is very fast compare to DRAM 
--DRAM is cheaper than SRAM
--SRAM is part of Soc
--NOR is a separate memory which is having XIP(Execute in place) capability, not all NOR memory have XIP capabilities.
--ROM is also a part of Soc
+- SRAM is very fast compare to DRAM 
+- DRAM is cheaper than SRAM
+- SRAM is part of Soc
+- NOR is a separate memory which is having XIP(Execute in place) capability, not all NOR memory have XIP capabilities.
+- ROM is also a part of Soc
 
 
 Bootloader can get executed in two stages
 One Stage
-1. when bootloader image hosted in XIP(NOR memory)
-2. when bootloader can be accommodated in SRAM
+1. When bootloader image hosted in XIP(NOR memory)
+2. When bootloader can be accommodated in SRAM
 (after copying complete bootloader image from NAND, EMMC/UFS/etc memory if it get fitted within the size of SRAM)
 --> Bootloader will execute in one stage.
 
