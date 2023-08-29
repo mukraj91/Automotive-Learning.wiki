@@ -1,5 +1,8 @@
 ### Digging Into Android Device Startup :
 
+
+* Understanding of HW
+
 * Bootloader
 * Linux kernel
 * init
@@ -8,6 +11,20 @@
 * Home Application
 
 
+
+
+***
+### Understanding of HW 
+Parts : 
+
+* Data Sheet 
+* Technical Reference Manual(TRM)
+* BIOS
+* SOC(System on chip)
+* Bootloader
+* DTSi 
+* Interface(I2C, UART, GPIO, CAN, SPI)
+* Peripherals Bring-up 
 
 
 ***
