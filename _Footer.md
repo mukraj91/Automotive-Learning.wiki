@@ -160,8 +160,8 @@ https://source.android.com/docs/core/architecture/partitions/generic-boot
 * What is Super image, and how super image working ?
 * What is vbmeta image
 * What is SRAM and DRAM 
-* What is fstab 
-fstab contains filesystem information of the device. 
+* What is fstab? 
+fstab contains filesystem information of the device. It is a configuration table designed to ease the burden of mounting and unmounting file systems to a machine. It is a set of rules used to control how different filesystems are treated each time they are introduced to a system. It can be viewed in this path **/etc/fstab**
 * What is init_boot
 before A13 boot.img contained generic RAMDISK along with GKI. A13 onwards now boot.img will only have gki and generic RAMDISK will be a separate
 image by name init_boot.img. init_boot.img contains contains only first stage **init** and property file that contains timestamp information.
