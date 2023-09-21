@@ -121,10 +121,12 @@ once the root file system mounted kernel will get access to init binary
 
 --TODO--
 
-DTB configuration 
-Device tree configuration
-What is Super image, and how super image working ?
-What is vbmeta image
+* DTB configuration 
+* Device tree configuration
+* What is Super image, and how super image working ?
+* What is vbmeta image
+* What is SRAM and DRAM 
+
 
 What is fstab ?
 
