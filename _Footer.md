@@ -105,17 +105,33 @@ Functions of Bootloader
 3. Sets the boot argument
    e.g ACPI configuration, DTB configuration 
 4. passes control to kernel image
+Note : (ACPI configuration)Advanced Configuration and Power Interface is an open standard that operating systems can use to discover and configure computer hardware components, to perform power management, auto configuration, and status monitoring.
 
 Note ACPI configuration, DTB configuration, Device tree configuration will be sent to kernel 
 
 bootloader passes these information to the kernel.
-kernel will use that information to identify different peripherals present in the system 
+kernel will use that information to identify different peripherals present in the system.
 
 Kernel do's
 - initialize peripherals like LCD, HDMI, Display etc
 - mount root file system
 once the root file system mounted kernel will get access to init binary
 - Starts the first user space process init
+
+
+--TODO--
+
+DTB configuration 
+Device tree configuration
+What is Super image, and how super image working ?
+What is vbmeta image
+
+What is fstab ?
+
+
+Link:
+https://source.android.com/docs/core/architecture/partitions/generic-boot
+
 
 ***
 
