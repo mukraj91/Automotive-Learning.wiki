@@ -119,16 +119,7 @@ once the root file system mounted kernel will get access to init binary
 - Starts the first user space process init
 
 
---TODO--
 
-* DTB configuration 
-* Device tree configuration
-* What is Super image, and how super image working ?
-* What is vbmeta image
-* What is SRAM and DRAM 
-
-
-What is fstab ?
 
 
 Link:
@@ -156,9 +147,29 @@ https://source.android.com/docs/core/architecture/partitions/generic-boot
 ![hm-ac](https://github.com/mukraj91/Automotive-Learning/assets/39798684/366faa44-0165-4775-b077-08b622e275cf)
 
 
+### Bootloader in Hypervised environment
+* first it loads dtb configurations i.e. sys_dtb and then ivi_dtb
+* loads hyp binaries into memory[DRAM]
+* loads sys_kernel and then loads ivi_kernel
 
 
+### Android image Discussion : 
 
+* DTB configuration 
+* Device tree configuration
+* What is Super image, and how super image working ?
+* What is vbmeta image
+* What is SRAM and DRAM 
+* What is fstab 
+fstab contains filesystem information of the device. 
+* What is init_boot
+before A13 boot.img contained generic RAMDISK along with GKI. A13 onwards now boot.img will only have gki and generic RAMDISK will be a separate
+image by name init_boot.img. init_boot.img contains contains only first stage **init** and property file that contains timestamp information.
+* What is vendor_boot.img
+vendor_boot.img contains vendor h/w specific kernel configuration and vendor drivers.
+
+
+* (Cold boot and Warm boot)
 
 
 
