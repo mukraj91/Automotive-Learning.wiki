@@ -182,14 +182,16 @@ vendor_boot.img contains vendor h/w specific kernel configuration and vendor dri
 * Device tree
 * Difference tools for debugging and profiling in android.
 
-* dumpsys
-* coredump ? 
+* dumpsys -> Tool runs on the device and dumps interesting information about the status of system services.
+   https://android.googlesource.com/platform/docs/source.android.com/+/76b1a6f/src/tech/input/dumpsys.md
+* coredump -> A [core dump](https://en.wikipedia.org/wiki/Core_dump) is a file containing a process's address space (memory) when the process terminates unexpectedly.https://wiki.archlinux.org/title/Core_dump
 * logcat -> Android framwork log 
 * adb -> Connect console 
 * gdb
 * dmesg -> Kernel log 
 * jtag debugging 
-* systrace 
+* systrace -> The systrace tool helps analyze the performance of your application by capturing and displaying execution times of your applications processes and other Android system processes
+ https://stuff.mit.edu/afs/sipb/project/android/docs/tools/help/systrace.html
 * watchdog -> https://linuxhint.com/linux-kernel-watchdog-explained/
 * Thread c++ print odd & even.
 * Hypervisor -> https://confluence.harman.com/confluence/display/SEES/Hypervisor+Security
