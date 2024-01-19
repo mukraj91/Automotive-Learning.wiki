@@ -193,9 +193,12 @@ vendor_boot.img contains vendor h/w specific kernel configuration and vendor dri
 * systrace -> The systrace tool helps analyze the performance of your application by capturing and displaying execution times of your applications processes and other Android system processes
  https://stuff.mit.edu/afs/sipb/project/android/docs/tools/help/systrace.html
 * watchdog -> https://linuxhint.com/linux-kernel-watchdog-explained/
-* Thread c++ print odd & even.
+* Thread c++ print odd & even. https://gist.github.com/jmurudi/7a2fc49e855cb0b308d19f277c7e12b7
 
 * Linker file 
 https://medium.com/@mkklyci/an-introduction-to-linker-files-crafting-your-own-for-embedded-projects-60ad17193229
 
+What is a kernel panic?
+A kernel panic is one of several Linux boot issues
+Tt is a situation when the kernel can't load properly and therefore the system fails to boot.
 
