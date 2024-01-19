@@ -194,10 +194,8 @@ vendor_boot.img contains vendor h/w specific kernel configuration and vendor dri
  https://stuff.mit.edu/afs/sipb/project/android/docs/tools/help/systrace.html
 * watchdog -> https://linuxhint.com/linux-kernel-watchdog-explained/
 * Thread c++ print odd & even.
-* Hypervisor -> https://confluence.harman.com/confluence/display/SEES/Hypervisor+Security
 
 * Linker file 
-
 https://medium.com/@mkklyci/an-introduction-to-linker-files-crafting-your-own-for-embedded-projects-60ad17193229
 
 
