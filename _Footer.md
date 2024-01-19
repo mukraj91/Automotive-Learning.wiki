@@ -173,4 +173,6 @@ vendor_boot.img contains vendor h/w specific kernel configuration and vendor dri
 
 
 
+Linker file 
 
+https://medium.com/@mkklyci/an-introduction-to-linker-files-crafting-your-own-for-embedded-projects-60ad17193229
