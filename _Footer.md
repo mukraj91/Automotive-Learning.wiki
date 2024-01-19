@@ -173,6 +173,29 @@ vendor_boot.img contains vendor h/w specific kernel configuration and vendor dri
 
 
 
-Linker file 
+
+
+# Miscellaneous Concepts:
+
+* System level work issue
+* DTS Configuration
+* Device tree
+* Difference tools for debugging and profiling in android.
+
+* dumpsys
+* coredump ? 
+* logcat -> Android framwork log 
+* adb -> Connect console 
+* gdb
+* dmesg -> Kernel log 
+* jtag debugging 
+* systrace 
+* watchdog -> https://linuxhint.com/linux-kernel-watchdog-explained/
+* Thread c++ print odd & even.
+* Hypervisor -> https://confluence.harman.com/confluence/display/SEES/Hypervisor+Security
+
+* Linker file 
 
 https://medium.com/@mkklyci/an-introduction-to-linker-files-crafting-your-own-for-embedded-projects-60ad17193229
+
+
